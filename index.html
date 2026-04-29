@@ -1,0 +1,44 @@
+﻿<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bubble Dragon Tower Jump</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <header class="hud">
+      <div class="title">Bubble Dragon: Sky Tower</div>
+      <div class="meta">
+        <span id="altitude">高度 0m</span>
+        <span id="score">分數 0</span>
+        <span id="lives">生命 3</span>
+        <span id="status">往上跳到塔頂</span>
+      </div>
+    </header>
+
+    <section class="game-wrap">
+      <canvas id="game" width="900" height="600" aria-label="Dragon jump game"></canvas>
+      <div class="overlay" id="overlay">
+        <h1 id="overlayTitle">小龍登塔</h1>
+        <p id="overlayText">左右移動 + 跳躍，踩對踏腳石一路向上</p>
+        <button id="startBtn">開始遊戲</button>
+      </div>
+    </section>
+
+    <footer class="tips">
+      <span>鍵盤: A/D 或 ←/→ 移動，W/↑/Space 跳躍</span>
+      <span>手機: 使用下方虛擬按鍵</span>
+    </footer>
+
+    <div class="touch-controls" aria-hidden="true">
+      <button data-key="left">◀</button>
+      <button data-key="jump">⤒</button>
+      <button data-key="right">▶</button>
+    </div>
+  </main>
+
+  <script type="module" src="./game.js"></script>
+</body>
+</html>
